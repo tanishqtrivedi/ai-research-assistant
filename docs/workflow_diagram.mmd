@@ -1,0 +1,11 @@
+flowchart LR
+  A[Scheduled trigger or analyst question] --> B[Ingest source documents]
+  B --> C[Chunk and embed content]
+  C --> D[Vector database retrieval]
+  A --> E[Classify request intent]
+  E --> F[Route to model]
+  D --> F
+  F --> G[Generate cited research brief]
+  G --> H[Human review for high-impact outputs]
+  H --> I[Deliver to Slack, Notion, email, or dashboard]
+  G --> J[Trace, evaluate, and monitor cost]

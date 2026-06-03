@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="560" viewBox="0 0 1320 560" role="img" aria-label="AI Research Assistant workflow diagram">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <style>
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 8; }
+      .accent { fill: #ecfeff; stroke: #0f766e; }
+      .review { fill: #fff7ed; stroke: #c2410c; }
+      .text { font: 16px Arial, sans-serif; fill: #0f172a; }
+      .small { font: 13px Arial, sans-serif; fill: #475569; }
+      .line { stroke: #334155; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="30" y="40" width="220" height="72" class="box accent"/>
+  <text x="50" y="72" class="text">Scheduled trigger or</text>
+  <text x="50" y="94" class="text">analyst question</text>
+  <rect x="310" y="40" width="190" height="72" class="box"/>
+  <text x="330" y="72" class="text">Ingest source</text>
+  <text x="330" y="94" class="text">documents</text>
+  <rect x="560" y="40" width="190" height="72" class="box"/>
+  <text x="580" y="72" class="text">Chunk and embed</text>
+  <text x="580" y="94" class="text">content</text>
+  <rect x="810" y="40" width="190" height="72" class="box"/>
+  <text x="830" y="72" class="text">Vector database</text>
+  <text x="830" y="94" class="text">retrieval</text>
+  <rect x="310" y="200" width="190" height="72" class="box"/>
+  <text x="330" y="232" class="text">Classify request</text>
+  <text x="330" y="254" class="text">intent</text>
+  <rect x="560" y="200" width="190" height="72" class="box accent"/>
+  <text x="580" y="232" class="text">Route to model</text>
+  <text x="580" y="254" class="small">OpenAI / Claude / Gemini</text>
+  <rect x="810" y="200" width="190" height="72" class="box accent"/>
+  <text x="830" y="232" class="text">Generate cited</text>
+  <text x="830" y="254" class="text">research brief</text>
+  <rect x="1060" y="200" width="190" height="72" class="box review"/>
+  <text x="1080" y="232" class="text">Human review</text>
+  <text x="1080" y="254" class="small">high-impact outputs</text>
+  <rect x="1060" y="360" width="190" height="72" class="box"/>
+  <text x="1080" y="392" class="text">Deliver to Slack,</text>
+  <text x="1080" y="414" class="text">Notion, email</text>
+  <rect x="810" y="360" width="190" height="72" class="box"/>
+  <text x="830" y="392" class="text">Trace, evaluate,</text>
+  <text x="830" y="414" class="text">monitor cost</text>
+  <path d="M250 76 H310" class="line"/>
+  <path d="M500 76 H560" class="line"/>
+  <path d="M750 76 H810" class="line"/>
+  <path d="M140 112 V236 H310" class="line"/>
+  <path d="M500 236 H560" class="line"/>
+  <path d="M905 112 V200" class="line"/>
+  <path d="M750 236 H810" class="line"/>
+  <path d="M1000 236 H1060" class="line"/>
+  <path d="M1155 272 V360" class="line"/>
+  <path d="M905 272 V360" class="line"/>
+</svg>
